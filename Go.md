@@ -227,3 +227,41 @@ Latency distribution:
   95% in 0.8404 secs
   99% in 1.9858 secs
 ```
+
+### Iris
+
+```
+Summary:
+  Total:	3.5686 secs
+  Slowest:	3.0863 secs
+  Fastest:	0.0000 secs
+  Average:	0.2377 secs
+  Requests/sec:	27717.1748
+  Total data:	296733 bytes
+  Size/request:	3 bytes
+
+Status code distribution:
+  [200]	98911 responses
+
+Response time histogram:
+  0.000 [430]	|
+  0.309 [87129]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.617 [2382]	|∎
+  0.926 [3695]	|∎
+  1.235 [1856]	|
+  1.543 [994]	|
+  1.852 [1406]	|
+  2.160 [395]	|
+  2.469 [417]	|
+  2.778 [83]	|
+  3.086 [124]	|
+
+Latency distribution:
+  10% in 0.0035 secs
+  25% in 0.0675 secs
+  50% in 0.1581 secs
+  75% in 0.2287 secs
+  90% in 0.4122 secs
+  95% in 0.9333 secs
+  99% in 1.8597 secs
+```
