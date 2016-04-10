@@ -265,3 +265,41 @@ Latency distribution:
   95% in 0.9333 secs
   99% in 1.8597 secs
 ```
+
+### Lars
+
+```
+Summary:
+  Total:	3.4980 secs
+  Slowest:	3.2309 secs
+  Fastest:	0.0000 secs
+  Average:	0.2019 secs
+  Requests/sec:	28101.6938
+  Total data:	294897 bytes
+  Size/request:	3 bytes
+
+Status code distribution:
+  [200]	98299 responses
+
+Response time histogram:
+  0.000 [707]	|
+  0.323 [87528]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.646 [1960]	|
+  0.969 [2997]	|∎
+  1.292 [1555]	|
+  1.615 [1341]	|
+  1.939 [1281]	|
+  2.262 [294]	|
+  2.585 [251]	|
+  2.908 [362]	|
+  3.231 [23]	|
+
+Latency distribution:
+  10% in 0.0110 secs
+  25% in 0.0450 secs
+  50% in 0.1056 secs
+  75% in 0.1451 secs
+  90% in 0.4229 secs
+  95% in 1.0041 secs
+  99% in 1.9152 secs
+``` 
