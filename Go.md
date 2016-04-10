@@ -189,3 +189,41 @@ Latency distribution:
   95% in 0.9798 secs
   99% in 1.8131 secs
 ```
+
+### Gin
+
+```
+Summary:
+  Total:	3.3236 secs
+  Slowest:	3.2105 secs
+  Fastest:	0.0000 secs
+  Average:	0.2349 secs
+  Requests/sec:	29614.3634
+  Total data:	1968540 bytes
+  Size/request:	20 bytes
+
+Status code distribution:
+  [200]	98427 responses
+
+Response time histogram:
+  0.000 [722]	|
+  0.321 [84713]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.642 [4201]	|∎
+  0.963 [4384]	|∎∎
+  1.284 [1705]	|
+  1.605 [1283]	|
+  1.926 [254]	|
+  2.247 [902]	|
+  2.568 [246]	|
+  2.889 [5]	|
+  3.211 [12]	|
+
+Latency distribution:
+  10% in 0.0300 secs
+  25% in 0.0778 secs
+  50% in 0.1351 secs
+  75% in 0.2387 secs
+  90% in 0.4959 secs
+  95% in 0.8404 secs
+  99% in 1.9858 secs
+```
