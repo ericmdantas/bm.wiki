@@ -42,38 +42,38 @@ Latency distribution:
 
 ```
 Summary:
-  Total:        3.6620 secs
-  Slowest:      3.1656 secs
-  Fastest:      0.0000 secs
-  Average:      0.2157 secs
-  Requests/sec: 27271.7348
-  Total data:   299607 bytes
-  Size/request: 3 bytes
+  Total:	3.4736 secs
+  Slowest:	2.8316 secs
+  Fastest:	0.0000 secs
+  Average:	0.2014 secs
+  Requests/sec:	28424.4780
+  Total data:	296208 bytes
+  Size/request:	3 bytes
 
 Status code distribution:
-  [200] 99869 responses
+  [200]	98736 responses
 
 Response time histogram:
-  0.000 [398]   |
-  0.317 [89687] |????????????????????????????????????????
-  0.633 [2057]  |
-  0.950 [1422]  |
-  1.266 [1358]  |
-  1.583 [200]   |
-  1.899 [436]   |
-  2.216 [661]   |
-  2.532 [2346]  |?
-  2.849 [633]   |
-  3.166 [671]   |
+  0.000 [582]	|
+  0.283 [86077]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.566 [3694]	|∎
+  0.849 [2100]	|
+  1.133 [1564]	|
+  1.416 [1105]	|
+  1.699 [1044]	|
+  1.982 [2134]	|
+  2.265 [140]	|
+  2.548 [234]	|
+  2.832 [62]	|
 
 Latency distribution:
-  10% in 0.0155 secs
-  25% in 0.0490 secs
-  50% in 0.0600 secs
-  75% in 0.1121 secs
-  90% in 0.2822 secs
-  95% in 1.2513 secs
-  99% in 2.5954 secs
+  10% in 0.0055 secs
+  25% in 0.0591 secs
+  50% in 0.0876 secs
+  75% in 0.1321 secs
+  90% in 0.3688 secs
+  95% in 1.0733 secs
+  99% in 1.8699 secs
 ```
 
 ### Negroni
