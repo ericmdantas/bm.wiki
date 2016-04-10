@@ -113,3 +113,41 @@ Latency distribution:
   95% in 1.0139 secs
   99% in 2.3956 secs
 ```
+
+### Echo - Standard
+
+```
+Summary:
+  Total:	3.0277 secs
+  Slowest:	2.9930 secs
+  Fastest:	0.0000 secs
+  Average:	0.2324 secs
+  Requests/sec:	32881.5493
+  Total data:	298665 bytes
+  Size/request:	3 bytes
+
+Status code distribution:
+  [200]	99555 responses
+
+Response time histogram:
+  0.000 [200]	|
+  0.299 [85572]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.599 [5203]	|∎∎
+  0.898 [3226]	|∎
+  1.197 [2367]	|∎
+  1.497 [722]	|
+  1.796 [1199]	|
+  2.095 [216]	|
+  2.394 [456]	|
+  2.694 [327]	|
+  2.993 [67]	|
+
+Latency distribution:
+  10% in 0.0160 secs
+  25% in 0.0806 secs
+  50% in 0.1496 secs
+  75% in 0.2031 secs
+  90% in 0.3979 secs
+  95% in 0.9987 secs
+  99% in 1.8658 secs
+```
