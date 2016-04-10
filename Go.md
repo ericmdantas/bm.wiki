@@ -80,36 +80,36 @@ Latency distribution:
 
 ```
 Summary:
-  Total:        4.3422 secs
-  Slowest:      3.2363 secs
-  Fastest:      0.0000 secs
-  Average:      0.1881 secs
-  Requests/sec: 22420.2260
-  Total data:   292059 bytes
-  Size/request: 3 bytes
+  Total:	3.4125 secs
+  Slowest:	3.2445 secs
+  Fastest:	0.0000 secs
+  Average:	0.2122 secs
+  Requests/sec:	29300.7232
+  Total data:	299964 bytes
+  Size/request:	3 bytes
 
 Status code distribution:
-  [200] 97353 responses
+  [200]	99988 responses
 
 Response time histogram:
-  0.000 [1213]  |
-  0.324 [86039] |????????????????????????????????????????
-  0.647 [2608]  |?
-  0.971 [1175]  |
-  1.295 [1683]  |
-  1.618 [982]   |
-  1.942 [1680]  |
-  2.265 [950]   |
-  2.589 [615]   |
-  2.913 [365]   |
-  3.236 [43]    |
+  0.000 [586]	|
+  0.324 [89523]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.649 [2285]	|∎
+  0.973 [2337]	|∎
+  1.298 [1178]	|
+  1.622 [920]	|
+  1.947 [670]	|
+  2.271 [1141]	|
+  2.596 [647]	|
+  2.920 [455]	|
+  3.245 [246]	|
 
 Latency distribution:
-  10% in 0.0015 secs
-  25% in 0.0105 secs
-  50% in 0.0560 secs
-  75% in 0.0951 secs
-  90% in 0.3648 secs
-  95% in 1.2271 secs
-  99% in 2.2781 secs
+  10% in 0.0080 secs
+  25% in 0.0551 secs
+  50% in 0.1086 secs
+  75% in 0.1556 secs
+  90% in 0.2690 secs
+  95% in 1.0139 secs
+  99% in 2.3956 secs
 ```
