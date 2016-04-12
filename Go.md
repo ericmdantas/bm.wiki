@@ -304,3 +304,41 @@ Latency distribution:
   95% in 1.0041 secs
   99% in 1.9152 secs
 ``` 
+
+### Vanilla Http/2
+
+```
+Summary:
+  Total:	8.7864 secs
+  Slowest:	4.7216 secs
+  Fastest:	0.0000 secs
+  Average:	0.3033 secs
+  Requests/sec:	10312.9473
+  Total data:	271842 bytes
+  Size/request:	3 bytes
+
+Status code distribution:
+  [200]	90614 responses
+
+Response time histogram:
+  0.000 [466]	|
+  0.472 [79202]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.944 [1694]	|
+  1.416 [2339]	|∎
+  1.889 [2322]	|∎
+  2.361 [2618]	|∎
+  2.833 [1007]	|
+  3.305 [539]	|
+  3.777 [180]	|
+  4.249 [183]	|
+  4.722 [64]	|
+
+Latency distribution:
+  10% in 0.0015 secs
+  25% in 0.0435 secs
+  50% in 0.1026 secs
+  75% in 0.1841 secs
+  90% in 0.9972 secs
+  95% in 1.8975 secs
+  99% in 2.9023 secs
+```
