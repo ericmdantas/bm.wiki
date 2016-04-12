@@ -114,6 +114,45 @@ Latency distribution:
   99% in 2.3956 secs
 ```
 
+### FastHttp
+
+```
+Summary:
+  Total:	2.8387 secs
+  Slowest:	2.1404 secs
+  Fastest:	0.0000 secs
+  Average:	0.2361 secs
+  Requests/sec:	35227.6559
+  Total data:	300000 bytes
+  Size/request:	3 bytes
+
+Status code distribution:
+  [200]	100000 responses
+
+Response time histogram:
+  0.000 [1]	|
+  0.214 [81113]	|∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎∎
+  0.428 [9012]	|∎∎∎∎
+  0.642 [1558]	|
+  0.856 [3241]	|∎
+  1.070 [1017]	|
+  1.284 [2411]	|∎
+  1.498 [188]	|
+  1.712 [16]	|
+  1.926 [765]	|
+  2.140 [678]	|
+
+Latency distribution:
+  10% in 0.0841 secs
+  25% in 0.1406 secs
+  50% in 0.1496 secs
+  75% in 0.1906 secs
+  90% in 0.3007 secs
+  95% in 0.8667 secs
+  99% in 1.8932 secs
+```
+
+
 ### Echo - Standard
 
 ```
